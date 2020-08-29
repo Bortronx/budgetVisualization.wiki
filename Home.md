@@ -6,7 +6,7 @@ Welcome to the budgetVisualization wiki!
 	ProposedBudget Item
 	 - Item Name
 	 - Single Item Value
-	 - <s>Budget Suggested Value</s>
+	 - Budget Suggested Value (?)
 	 - % compared to last year
 	 - Illustration (Base Illustration)
 	 - Active State
