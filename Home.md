@@ -1,18 +1,15 @@
-Welcome to the budgetVisualization wiki!
-
-
 	Components/Classes:
 	
 	ProposedBudget Item
 	 - Item Name
 	 - Single Item Value
-	 - Budget Suggested Value (?)
+	 - Budget Suggested Value
 	 - % compared to last year
 	 - Illustration (Base Illustration)
 	 - Active State
 	 - NotActive State
-	 
-	 - Selection Type (Years, Single Unit, )- Belonging Section
+	 - Belonging Section (?)
+	 - Selection Type (Years, Single Unit, )
 	
 	Static ProposedBudget Item 
 	 - Id
