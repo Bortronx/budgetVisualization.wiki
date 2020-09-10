@@ -1,16 +1,16 @@
 
 
-6. Test Changes In release mode.
+1. Test Changes In release mode.
 	- Visual Studio Change Solution Configuration to Release
 	- Make sure to clean cache on the browser
 
-7. Publish
+2. Publish
 	- Build > Publish
 	- Select Folder (Set a location)
 	- Publish
 	- Go to the publish directory
 	
-8. Firebase
+3. Firebase
 	- Download the Console
 	- Put credentials from firebase project
 	- Type "cd" to know your current directory
